@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item component="ComponentInfo{com.bbm/com.bbm.ui.activities.StartupActivity}" drawable="ic_bb10_icon_pack_bbm" />
+    <item component="ComponentInfo{com.blackberry.calendar/com.blackberry.calendar.AllInOneActivity}" drawable="ic_bb10_icon_pack_calendar" />
+    <item component="ComponentInfo{com.blackberry.camera/com.blackberry.camera.ui.coordination.MainActivity}" drawable="ic_bb10_icon_pack_camera" />
+    <item component="ComponentInfo{com.blackberry.contacts/com.android.contacts.activities.PeopleDrawerActivity}" drawable="ic_bb10_icon_pack_contacts" />
+    <item component="ComponentInfo{com.mediamushroom.easymigrate/com.mediamushroom.easymigrate.UI.EasyMigrateActivityCompat}" drawable="ic_bb10_icon_pack_device_transfer" />
+    <item component="ComponentInfo{com.blackberry.privacydashboard/com.blackberry.privacydashboard.SafeguardActivity}" drawable="ic_bb10_icon_pack_dtek" />
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_bb10_icon_pack_file_manager" />
+    <item component="ComponentInfo{com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadList}" drawable="ic_bb10_icon_pack_file_manager" />
+    <item component="ComponentInfo{com.blackberry.help/com.blackberry.help.MainActivity}" drawable="ic_bb10_icon_pack_help" />
+    <item component="ComponentInfo{com.blackberry.hub/com.blackberry.hub.ui.IntroActivity}" drawable="ic_bb10_icon_pack_hub" />
+    <item component="ComponentInfo{com.blackberry.jot/com.blackberry.jot.MainActivity}" drawable="ic_bb10_icon_pack_notable" />
+    <item component="ComponentInfo{com.blackberry.notes/com.blackberry.notes.ui.list.NotesListActivity}" drawable="ic_bb10_icon_pack_notes" />
+    <item component="ComponentInfo{com.android.dialer/com.android.dialer.DialtactsActivity}" drawable="ic_bb10_icon_pack_phone" />
+    <item component="ComponentInfo{com.android.dialer/com.android.dialer.app.DialtactsActivity}" drawable="ic_bb10_icon_pack_phone" />
+    <item component="ComponentInfo{com.blackberry.batterycenter/com.blackberry.batterycenter.LaunchActivity}" drawable="ic_bb10_icon_pack_power_center" />
+    <item component="ComponentInfo{com.blackberry.passwordkeeper/com.blackberry.passwordkeeper.WhatsNewActivity}" drawable="ic_bb10_icon_pack_pw_keeper" />
+    <item component="ComponentInfo{com.blackberry.universalsearch/com.blackberry.assistantapp.MainActivity}" drawable="ic_bb10_icon_pack_search" />
+    <item component="ComponentInfo{com.blackberry.tasks/com.blackberry.tasks.ui.list.TasksListActivity}" drawable="ic_bb10_icon_pack_tasks" />
+</resources>
